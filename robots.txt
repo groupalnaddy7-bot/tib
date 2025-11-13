@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://tib-90b.pages.dev/sitemap.xml
